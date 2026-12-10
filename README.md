@@ -85,14 +85,6 @@ Bản chưa chống trùng cộng học phí hai lần: SV100 đăng ký 3 tín 
 ![Gửi lại cùng ID sau khi sửa](cau-5-03-gui-lai-sau-khi-sua.png)
 ![Đã bỏ qua thông báo trùng](cau-5-04-bo-qua-thong-bao-trung.png)
 
-## Giới hạn của bản thực hành
-
-- Code được lấy từ bài làm gốc; ảnh thể hiện nhiều thời điểm thử nghiệm, gồm cả phiên bản trước khi sửa.
-- `processed_ids`, tổng học phí, thời khóa biểu, thống kê và lịch sử gửi lại đều nằm trong RAM, mất khi chương trình khởi động lại. Chống trùng hiện chỉ có hiệu lực trong cùng phiên Học phí. Trong ứng dụng thực tế cần lưu ID và thay đổi nghiệp vụ trong một giao dịch cơ sở dữ liệu, với ràng buộc duy nhất cho ID.
-- Email và Thời khóa biểu chưa chống xử lý trùng. Thống kê dùng set để không đếm lặp cùng sinh viên trong một môn ở cùng phiên chạy.
-- Chưa có validation đầu vào đầy đủ, tự kết nối lại hay cơ chế xử lý bản tin lỗi. Đây là chương trình minh họa bài học.
-- Các ảnh là ảnh chụp do người làm cung cấp, đã đổi tên để phân nhóm theo câu hỏi; không phải ảnh được tạo ra từ lần kiểm tra mới.
-
 ## Tệp trong repo
 
 | Tệp | Vai trò |
